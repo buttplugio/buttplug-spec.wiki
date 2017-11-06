@@ -14,3 +14,4 @@ Who is working on what:
 | | Video Player (Web) | https://github.com/FredTungsten/ScriptPlayer/tree/master/ScriptPlayer/ScriptPlayer.WebPlayer |
 | | Video Sampler / Script Generator | https://github.com/FredTungsten/ScriptPlayer/tree/master/ScriptPlayer/ScriptPlayer.VideoSync |
 | | FunScripts | https://github.com/FredTungsten/ScriptPlayer/tree/master/Scripts |
+| @inari_whitebear | KSP Client | https://github.com/Inari-Whitebear/KSPButtplug |
