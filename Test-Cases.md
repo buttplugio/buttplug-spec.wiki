@@ -53,6 +53,7 @@
 * Non-SSL connections
 * SSL connections
 * Websocket timeout handling
+* Remote websocket disconnect handling
 
 # Device Specific Test Cases
 
