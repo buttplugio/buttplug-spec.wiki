@@ -13,3 +13,4 @@ Who is working on what:
 | @fredtungsten | Video Player (Windows) | https://github.com/FredTungsten/ScriptPlayer |
 | | FunScripts | https://github.com/FredTungsten/Scripts |
 | @inari_whitebear | KSP Client | https://github.com/Inari-Whitebear/KSPButtplug |
+| @bnm12 | A C# Buttplug example | https://github.com/bnm12/ButtPlug-ExampleApplication |
