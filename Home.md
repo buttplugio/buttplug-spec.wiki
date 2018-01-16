@@ -14,3 +14,4 @@ Who is working on what:
 | | FunScripts | https://github.com/FredTungsten/Scripts |
 | @inari_whitebear | KSP Client | https://github.com/Inari-Whitebear/KSPButtplug |
 | @bnm12 | A C# Buttplug example | https://github.com/bnm12/ButtPlug-ExampleApplication |
+| @Damitrix | A Unity example | https://github.com/Damitrix/ButtplugClient-Unity-CSharp-Example |
